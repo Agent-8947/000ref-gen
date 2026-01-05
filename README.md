@@ -1,1 +1,83 @@
-# 000ref-gen
+# DNA Matrix Site
+
+Этот сайт был экспортирован из DNA Matrix Builder.
+
+## 🚀 Быстрый старт
+
+```bash
+# Установите зависимости
+npm install
+
+# Запустите dev-сервер
+npm run dev
+```
+
+Откройте [http://localhost:3000](http://localhost:3000) в браузере.
+
+## 📦 Сборка для продакшена
+
+```bash
+npm run build
+```
+
+Production-сборка будет в папке `dist`.
+
+## 🌐 Деплой на Vercel
+
+### Вариант 1: Через Vercel CLI
+
+```bash
+# Установите Vercel CLI
+npm i -g vercel
+
+# Деплой
+vercel --prod
+```
+
+### Вариант 2: Через GitHub
+
+1. Загрузите на GitHub:
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin YOUR_GITHUB_REPO_URL
+git push -u origin main
+```
+
+2. Перейдите на [vercel.com](https://vercel.com)
+3. Нажмите "New Project"
+4. Импортируйте ваш GitHub репозиторий
+5. Нажмите "Deploy"
+
+## 📁 Структура проекта
+
+```
+dna-matrix-site/
+├── components/          # React компоненты сайта
+│   ├── Viewer.tsx      # Главный компонент
+│   ├── Hero.tsx
+│   ├── Navbar.tsx
+│   └── ...
+├── utils/              # Утилиты
+├── store.ts            # Состояние (Zustand)
+├── App.tsx             # Приложение
+├── index.tsx           # Точка входа
+├── index.css           # Стили
+├── vite.config.ts      # Конфигурация Vite
+└── package.json        # Зависимости
+```
+
+## 🛠️ Технологии
+
+- **React 19** - UI библиотека
+- **TypeScript** - Типизация
+- **Vite** - Сборщик
+- **Zustand** - Управление состоянием
+- **Framer Motion** - Анимации
+- **Lucide React** - Иконки
+- **Tailwind CSS** - Стилизация
+
+## 📝 Лицензия
+
+MIT
